@@ -50,7 +50,38 @@ Se você utiliza updateone, ele altera o primeiro que encontrar.
 
 db.aluno.updateOne(
   {aqui é meu filtro},
-  {aqui o que vai ser trocado}
+ $set {aqui o que vai ser trocado}
 )
 
+termo colunas normais. sao que sao chave valor, e nao sao arrays ou subdocumentos, a gente usa o $set
 
+{
+    nome: "Ana Silva",
+    idade: 28,
+    cargo: "Desenvolvedora Frontend",
+    departamento: "Tecnologia",
+    salario: 7500.00,
+    data_contratacao: new Date("2021-03-15"),
+    ativo: true,
+    habilidades: ["JavaScript", "React", "CSS", "HTML"],
+    contato: {
+      email: "ana.silva@empresa.com",
+      telefone: "11-98765-4321"
+    }
+  },
+
+Sub-documento
+
+
+
+
+Toda vez que eu tenho um subdocumento, eu preciso identificar o dot para identificar aquilo la dentro.
+
+exemplo: contato.email ou seja o dot.
+adiretiva $
+
+
+
+Sub-documentos
+Tratativas
+Updates
